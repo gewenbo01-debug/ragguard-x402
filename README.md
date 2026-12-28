@@ -2,6 +2,8 @@
 
 [![RAGGuard x402](https://ragguard.psyverse.fun/badge.svg?scenario=rag_pinecone_cross_tenant)](https://ragguard.psyverse.fun/report?scenario=rag_pinecone_cross_tenant)
 [![Glama MCP Connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/ragguard-x402/badge.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/ragguard-x402)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-ragguard-x402-98e7dd9b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-ragguard-x402-98e7dd9b)
+
 
 Deterministic sub-5ms **RAG, Vector DB & Knowledge-Base Ingestion Security Firewall** via **x402 ($0.002–$0.003 Base USDC)**, **Streamable HTTP MCP**, and **zero-network CLI**.
 
