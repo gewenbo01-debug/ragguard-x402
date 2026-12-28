@@ -1,0 +1,35 @@
+{
+  "name": "ragguard-x402",
+  "version": "1.0.0",
+  "description": "Deterministic sub-5ms RAG, Vector DB & Knowledge-Base Ingestion Security Firewall catching indirect prompt injection, missing Pinecone/Qdrant/pgvector tenant isolation, pre-embedding PII/secrets & SSRF document loaders via x402 ($0.002 Base USDC), MCP & zero-network CLI.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "ragguard-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "rag-security",
+    "vector-database",
+    "pinecone",
+    "pgvector",
+    "qdrant",
+    "prompt-injection",
+    "tenant-isolation",
+    "langchain",
+    "llamaindex",
+    "ai-agent-tools",
+    "claude-code-hook",
+    "mcp",
+    "x402",
+    "base-usdc"
+  ],
+  "author": "GeWenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}

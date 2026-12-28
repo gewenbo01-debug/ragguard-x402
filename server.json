@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gewenbo01-debug/ragguard-x402",
+  "description": "RAG & Vector DB security firewall: tenant isolation, indirect injection & PII scrub ($0.002).",
+  "repository": {
+    "url": "https://github.com/gewenbo01-debug/ragguard-x402",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ragguard.psyverse.fun/mcp"
+    }
+  ]
+}
